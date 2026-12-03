@@ -36,6 +36,16 @@ public class HomePageTest extends BaseTest {
         homePage.open();
     }
 
+    @Test(description = "HOME_TEST - Verify Allure Evidence")
+    public void testCaptureEvidence() {
+
+        Assert.assertTrue(
+                false,
+                "Testing evidence when test case fails"
+        );
+    }
+
+
     // ============================
     // HOME_001 / HOME_002
     // Verify Cybersoft Logo
